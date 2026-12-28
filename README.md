@@ -34,5 +34,4 @@
 
 ### 📫 Contato / Contact
 
-* **GitHub:** [@eutatie](https://github.com/eutatie)
-* **LinkedIn:** [Adicione seu link preferido aqui](https://www.linkedin.com/in/tatiana-alves-56bb68429/)
+* **LinkedIn:** [(https://www.linkedin.com/in/tatiana-alves-56bb68429/)
