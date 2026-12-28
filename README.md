@@ -1,35 +1,38 @@
-# Olá, eu sou a Tatiana! 👋
+# Tatie (`@eutatie`)
 
-Bacharelanda em Ciência da Computação, com bagagem de mais de 4 anos em operações técnicas, suporte e análise investigativa. Com conhecimentos empíricos em software e hardware.
-
-Stack de Estudos & Ferramentas:
-
-• Linguagem: `Python` `SQL`
-
-• Cloud & DevOps: `AWS` `Git/GitHub`
-
-• Conceitos: `Segurança de Dados` `Segurança em Nuvem`
+**PT** | Desenvolvedora em formação e entusiasta de dados e tecnologia. Aprendendo de forma independente através de cursos livres, documentação e projetos práticos.\
+**EN** | Aspiring developer and data/tech enthusiast. Learning independently through free courses, documentation, and hands-on projects.
 
 ---
 
-### 🚀 Sobre mim
+### 📚 Estudos / Learning
 
-- 🔭 Atualmente estou em busca de novas oportunidades como **Analista de Sistemas**
-- 📍 Localização: São Paulo - SP
-- 💬 **Pergunte-me sobre:** Fundamentos de Computação: Estrutura de dados, lógica, algoritmos e arquitetura de sistemas.
+* **CS50** — Introduction to Computer Science *(Harvard / curso livre — aulas assistidas)*
 
 ---
 
-### 📊 Estatísticas do GitHub
+### 🛠️ Projetos / Projects
 
-Sinta-se à vontade para explorá-las!
-
-![Estatísticas do GitHub de Tatiana](https://github-readme-stats.vercel.app/api?username=eutatie&show_icons=true&theme=radical)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=eutatie&layout=compact&theme=radical)
+* **Cycle** — Bot de Discord construído com Python, SQLite e Gemini API.\
+  *Discord bot built with Python, SQLite, and Gemini API.*
+* **motor_saas.py** — Projeto prático em Python para lógica de negócios/SaaS.\
+  *Hands-on Python project for SaaS/business logic.*
+* **Inventory & Schema (`schema.sql` / `inventory.py`)** — Modelagem de banco de dados relacional em SQL integrada com Python.\
+  *Relational database modeling in SQL integrated with Python.*
+* **LearningAPI** — Estudos e testes práticos de criação e consumo de APIs.\
+  *Studies and practical tests on building and consuming APIs.*
 
 ---
 
-### 📫 Como me encontrar
+### 🧰 Tecnologias / Tech Stack
 
-- **LinkedIn:** [Tatiana C.](https://www.linkedin.com/in/tatiana-cattaneo-56bb68429)
-- **E-mail:** [eutatie@gmail.com]
+* **Linguagens / Languages:** Python, SQL, Jiki
+* **Banco de Dados / Database:** SQLite, PostgreSQL
+* **Ferramentas & APIs:** Git, GitHub, Gemini API
+
+---
+
+### 📫 Contato / Contact
+
+* **GitHub:** [@eutatie](https://github.com/eutatie)
+* **LinkedIn:** [Adicione seu link preferido aqui](https://www.linkedin.com/in/tatiana-alves-56bb68429/)
